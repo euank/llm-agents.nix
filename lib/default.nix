@@ -204,6 +204,11 @@ inputs.nixpkgs.lib.extend (
         githubId = 53418317;
         name = "Shiki";
       };
+      whazor = {
+        github = "whazor";
+        githubId = 184182;
+        name = "Nanne";
+      };
     };
   }
 )
